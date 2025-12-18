@@ -1,0 +1,60 @@
+:root { --mavi: #6bc2f1 }
+
+.bg-mavi { background-color: var(--mavi) }
+.bg-boz { background-color: #f1f1f1 }
+.bg-goy {background-color: #072035;}
+.text-boz {color: #1d1d1d}
+.text-mavi { color: var(--mavi) }
+.text-ag {color: #fff;}
+
+#art1 {
+    background: url('img/art1.jpg') center/cover;
+}
+#art2 {
+    background: url('img/art2.jpg') center/cover
+}
+#art1:hover, #art2:hover { opacity: .5; }
+#art1:hover h3, #art2:hover h3 { display: initial!important }
+
+.vh-50 { height: 50vh }
+.wdth {width: 100%;}
+.wdth2 {max-width: 500px;}
+
+.mrgn {margin: auto;}
+
+header { background: url('img/headerbg.jpg') 60% 50%/cover }
+
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    width: 60px;
+    height: 60px;
+    font-size: 3em;
+}
+
+.carousel-item { height: 300px;}
+.carousel-caption { top: 1rem; bottom: none;}
+.carousel-indicators [data-bs-target] { 
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    border-top: none;
+    border-bottom: none;
+}
+.carousel-indicators .active {
+    height: 70px;
+    width: 70px;
+}
+.carousel-indicators [aria-label="Slide 1"] { background: url('img/slider4.png') center/cover; }
+.carousel-indicators [aria-label="Slide 2"] { background: url('img/slider2.png') center/cover; }
+.carousel-indicators [aria-label="Slide 3"] { background: url('img/slider1.png') center/cover; }
+.carousel-indicators [aria-label="Slide 4"] { background: url('img/slider3.png') center/cover; }
+.carousel-indicators [aria-label="Slide 5"] { background: url('img/slider5.png') center/cover; }
+
+.carousel-control-prev, 
+.carousel-control-next {
+    background: none!important;
+    border: none!important;
+}
